@@ -13,10 +13,10 @@ Notes:
     * The next 6 bytes are the "Node From" (ascii encoding);
     * The next 6 bytes are the "Node To" (ascii encoding);
 * In 'row' 5 + the number of variables, the actual data is recorded:
-    * in 4 bytes field of  IEEE 754 floating point, little endian;
-    * In the first of 4 bytes are the time for the first simulation step;
+    * They are 4 bytes fields of IEEE 754 floating point, little endian;
+    * The first of 4 bytes are the time for the first simulation step;
     * Then comes the variables data, in the same sequence which the variables are given;
-    * This sequence repeats for all simulation's steps.
+        * This sequence repeats for all simulation's steps.
 
 ## Variables Types
 
