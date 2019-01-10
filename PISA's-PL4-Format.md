@@ -1,4 +1,4 @@
-## Binary byte position
+## Binary byte positions
 
 ![PL4 Description](https://github.com/ldemattos/readPL4/blob/master/misc/PL4_Description.png)
 
