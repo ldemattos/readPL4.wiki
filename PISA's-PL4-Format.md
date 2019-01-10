@@ -12,7 +12,7 @@ Notes:
     * The following byte, or fourth 'column' contains the varieble type (ascii encoding);
     * The next 6 bytes are the "Node From" (ascii encoding);
     * The next 6 bytes are the "Node To" (ascii encoding);
-* In 'row 5' the actual data is recorded:
+* In 'row' 5 + the number of variables the actual data is recorded:
     * in 4 bytes field of  IEEE 754 floating point, little endian;
     * The data is stored in the same sequence of the variables 
 * 
