@@ -8,8 +8,13 @@ Notes:
 * #VAR X2 - In this field there is twice the number of variables. Not including the time. (4 bytes integer);
 * PL4 SIZE+1 - The PL4 file size in bytes + 1 byte (4 bytes integer);
 * The 'row' 4 precedes the variables description. It is filled with zeroes;
+    * Every variable 'row' starts with the sequence of 202020 in the first three bytes;
+    * The following byte, or fourth 'column' contains the varieble type (ascii encoding);
+    * The next 6 bytes are the "Node From" (ascii enconding);
+    * The next 6 bytes are the "Node To" (ascii enconding);
 * In 'row 5' the actual data is recorded:
     * in 4 bytes field of  IEEE 754 floating point, little endian;
+    * The data is stored in the same sequence of the variables 
 * 
 
 
