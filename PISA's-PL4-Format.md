@@ -10,8 +10,8 @@ Notes:
 * The 'row' 4 precedes the variables description. It is filled with zeroes;
     * Every variable 'row' starts with the sequence of 202020 in the first three bytes;
     * The following byte, or fourth 'column' contains the varieble type (ascii encoding);
-    * The next 6 bytes are the "Node From" (ascii enconding);
-    * The next 6 bytes are the "Node To" (ascii enconding);
+    * The next 6 bytes are the "Node From" (ascii encoding);
+    * The next 6 bytes are the "Node To" (ascii encoding);
 * In 'row 5' the actual data is recorded:
     * in 4 bytes field of  IEEE 754 floating point, little endian;
     * The data is stored in the same sequence of the variables 
