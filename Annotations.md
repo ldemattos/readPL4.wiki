@@ -10,3 +10,5 @@
 [[5] https://stackoverflow.com/questions/16573089/reading-binary-data-into-pandas](https://stackoverflow.com/questions/16573089/reading-binary-data-into-pandas)
 
 [[6] https://stackoverflow.com/questions/5804052/improve-speed-of-reading-and-converting-from-binary-file](https://stackoverflow.com/questions/5804052/improve-speed-of-reading-and-converting-from-binary-file)
+
+[[7] https://docs.scipy.org/doc/numpy-1.15.0/reference/generated/numpy.memmap.html](https://docs.scipy.org/doc/numpy-1.15.0/reference/generated/numpy.memmap.html)
