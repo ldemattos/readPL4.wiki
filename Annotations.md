@@ -6,3 +6,7 @@
 [[3] https://stackoverflow.com/questions/5804052/improve-speed-of-reading-and-converting-from-binary-file](https://stackoverflow.com/questions/5804052/improve-speed-of-reading-and-converting-from-binary-file)
 
 [[4] https://en.wikipedia.org/wiki/Endianness](https://en.wikipedia.org/wiki/Endianness)
+
+[[5] https://stackoverflow.com/questions/16573089/reading-binary-data-into-pandas](https://stackoverflow.com/questions/16573089/reading-binary-data-into-pandas)
+
+[[6] https://stackoverflow.com/questions/5804052/improve-speed-of-reading-and-converting-from-binary-file](https://stackoverflow.com/questions/5804052/improve-speed-of-reading-and-converting-from-binary-file)
