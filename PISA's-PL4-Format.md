@@ -9,7 +9,7 @@
 * PL4 SIZE+1 - The PL4 file size in bytes + 1 byte (4 bytes integer);
 * The 'row' 4 precedes the variables description. It is filled with zeroes;
     * Every variable 'row' starts with the sequence of 202020 in the first three bytes;
-    * The following byte, or fourth 'column', contains the variable type (ascii encoding);
+    * The following byte 'VT', or fourth 'column', contains the variable type (ascii encoding);
     * The next 6 bytes are the "Node From" (ascii encoding);
     * The next 6 bytes are the "Node To" (ascii encoding);
 * In 'row' 5 + the number of variables, the actual data is recorded:
