@@ -3,7 +3,7 @@
 ![PL4 Description](https://github.com/ldemattos/readPL4/blob/master/misc/PL4_Description.png)
 
 Notes:
-* ?TMAX? - This field is related to TMAX, however it is not exactly TMAX. Still needs further investigation;
+* ?TMAX? - This field is related to TMAX, however it is not exactly TMAX. _Still needs further investigation_;
 * DELTAT - 4 bytes IEEE 754 floating point, little endian;
 * #VAR X2 - In this field there is twice the number of variables. Not including the time. (4 bytes integer);
 * PL4 SIZE+1 - The PL4 file size in bytes + 1 byte (4 bytes integer);
