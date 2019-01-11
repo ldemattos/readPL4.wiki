@@ -19,7 +19,7 @@
         * The above mentioned sequence repeats for all simulation's steps.
 * With the current information, the number of simulations steps can be calculated as: STEPS = (PL4 SIZE - 5\*16 - #VAR\*16) / ((#VAR+1)\*4);
     * That information allows to dynamically allocate the array to store the simulations results with the dimensions of STEPS x #VAR+1 (the +1 stands for the time column);
-* As consequence, TMAX = STEPS*DELTAT;
+* As consequence, TMAX = (STEPS-1)*DELTAT;
 
 ## Variables Types
 
