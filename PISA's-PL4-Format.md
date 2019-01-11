@@ -17,7 +17,7 @@
     * The first 4 bytes are the time for the first simulation step;
     * Then comes the variables data, in the same sequence which the variables are given, for the first time step;
         * The above mentioned sequence repeats for all simulation's steps.
-* With the current information, the number of simulations steps can be calculated as: STEPS = (PL4 SIZE - 5*16 - #VAR*16) / ((#VAR+1)*4);
+* With the current information, the number of simulations steps can be calculated as: STEPS = (PL4 SIZE - 5\*16 - #VAR\*16) / ((#VAR+1)\*4);
     * That information allows to dynamically allocate the array to store the simulations results with the dimensions of STEPS x #VAR+1 (the +1 stands for the time column);
 
 ## Variables Types
