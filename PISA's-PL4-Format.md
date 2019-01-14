@@ -23,6 +23,8 @@
 
 ## Variables Types
 
+Translation codes for VT byte. This table still needs to be filled with other variables types.
+
 |Integer|Description|PL4 WideNN|
 |-------|-----------|----------|
 |4|Node voltage|V-node|
