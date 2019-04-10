@@ -12,3 +12,4 @@
 [[6] https://stackoverflow.com/questions/5804052/improve-speed-of-reading-and-converting-from-binary-file](https://stackoverflow.com/questions/5804052/improve-speed-of-reading-and-converting-from-binary-file)
 
 [[7] https://docs.scipy.org/doc/numpy-1.15.0/reference/generated/numpy.memmap.html](https://docs.scipy.org/doc/numpy-1.15.0/reference/generated/numpy.memmap.html)
+[[8] https://superuser.com/questions/494245/what-does-an-asterisk-mean-in-hexdump-output](https://superuser.com/questions/494245/what-does-an-asterisk-mean-in-hexdump-output)
