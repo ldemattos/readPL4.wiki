@@ -45,12 +45,12 @@ Translation codes for VT byte. This table still needs to be filled with other va
 * PL4 SIZE+1 - The PL4 file size in bytes + 1 byte (4 bytes integer);
 * OUT_TYPE: Describes what was asked by the user as output (4 bytes integer):
 
-|Description|OUT_TYPE0|OUT_TYPE1|
-|-----------|----------|-------|
-|Polar|1 |2|
-|Rectangular|2|2|
-|Rectangular and Polar|3|4|
-|Nothing|0|1|
+|Description|OUT_TYPE0|OUT_TYPE1|ORDER|
+|-----------|---------|---------|-----|
+|Polar|1|2|Z / Angle|
+|Rectangular|2|2||Re / Im|
+|Rectangular and Polar|3|4|Z / Angle / Re / Im|
+|Nothing|0|1|-|
 
 * The 'row' 4 precedes the variables description. It is filled with zeroes;
     * Every variable 'row' starts with the sequence of 202020 in the first three bytes;
