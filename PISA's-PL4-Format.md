@@ -34,7 +34,7 @@ Translation codes for VT byte. This table still needs to be filled with other va
 |8|Branch voltage|V-bran|V-bran|
 |9|Branch current|I-bran|I-bran|
 
-### Frequency Scan
+### Frequency domain (UNDER DEVELOPMENT)
 
 ![PL4 Description](https://github.com/ldemattos/readPL4/blob/master/misc/PL4_Description.png)
 
@@ -43,14 +43,14 @@ Translation codes for VT byte. This table still needs to be filled with other va
 * DELTAF - 4 bytes IEEE 754 floating point, little endian;
 * #VAR X2 - In this field there is twice the number of variables. Not including the time. (4 bytes integer);
 * PL4 SIZE+1 - The PL4 file size in bytes + 1 byte (4 bytes integer);
-* OUT_TYPE: Describes what was asked by the user as output (4 bytes integer):
+* OUTTYPE / NVAR both (4 bytes integer):
 
-|Description|OUT_TYPE0|OUT_TYPE1|ORDER|
-|-----------|---------|---------|-----|
+|Description|OUTTYPE|NVAR|ORDER|
+|-----------|-------|----|-----|
+|Nothing|0|1|1|
 |Polar|1|2|Z / Angle|
 |Rectangular|2|2|Re / Im|
 |Rectangular and Polar|3|4|Z / Angle / Re / Im|
-|Nothing|0|1|-|
 
 * The 'row' 4 precedes the variables description. It is filled with zeroes;
     * Every variable 'row' starts with the sequence of 202020 in the first three bytes;
