@@ -43,8 +43,12 @@ Translation codes for VT byte. This table still needs to be filled with other va
 * DELTAF - 4 bytes IEEE 754 floating point, little endian;
 * #VAR X2 - In this field there is twice the number of variables. Not including the time. (4 bytes integer);
 * PL4 SIZE+1 - The PL4 file size in bytes + 1 byte (4 bytes integer);
-* OUT_TYPE - Description of requested variales (4 bytes integer)
-     * 4: R,X,Z and angle;
+|Description|OUT_TYPE0|OUT_TYPE1|
+|-----------|----------|-------|
+|Rectangular|1 |2|
+|Polar|2|2|
+|Rectangular and Polar|3|4|
+|Noothing|0|1|
 * The 'row' 4 precedes the variables description. It is filled with zeroes;
     * Every variable 'row' starts with the sequence of 202020 in the first three bytes;
     * The following byte 'VT', or fourth 'column', contains the variable type (ascii encoding);
