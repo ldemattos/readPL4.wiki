@@ -23,7 +23,7 @@
     * This information allows to dynamically allocate the array to store the simulations results with the dimensions of STEPS x #VAR+1 (the +1 stands for the time column);
 * As consequence, TMAX = (STEPS-1)*DELTAT;
 
-## Variables Types
+#### Variables Types
 
 Translation codes for VT byte. This table still needs to be filled with other variables types.
 
