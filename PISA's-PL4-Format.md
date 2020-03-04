@@ -48,7 +48,7 @@ Translation codes for VT byte. This table still needs to be filled with other va
 |Description|OUT_TYPE0|OUT_TYPE1|ORDER|
 |-----------|---------|---------|-----|
 |Polar|1|2|Z / Angle|
-|Rectangular|2|2||Re / Im|
+|Rectangular|2|2|Re / Im|
 |Rectangular and Polar|3|4|Z / Angle / Re / Im|
 |Nothing|0|1|-|
 
