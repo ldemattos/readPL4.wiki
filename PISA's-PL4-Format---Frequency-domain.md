@@ -16,7 +16,7 @@
 |Rectangular|2|2|Re / Im|
 |Rectangular and Polar|3|4|Abs / Angle / Re / Im|
 
-* The 'row' 4 precedes the variables description. It is filled with zeroes;
+* In 'row' 5 begins the variables description, where:
     * Every variable 'row' starts with the sequence of 202020 in the first three bytes;
     * The following byte 'VT', or fourth 'column', contains the variable type (ascii encoding);
     * The next 6 bytes are the "Node From" (ascii encoding);
@@ -28,7 +28,6 @@
         * The above mentioned sequence repeats for all simulation's steps.
 * With the current information, the number of simulations steps can be calculated as: STEPS = (PL4 SIZE - 5\*16 - #VAR\*16) / ((#VAR+1)\*4);
     * This information allows to dynamically allocate the array to store the simulations results with the dimensions of STEPS x #VAR+1 (the +1 stands for the time column);
-* As consequence, TMAX = (STEPS-1)*DELTAT;
 
 ## Variables Types
 
