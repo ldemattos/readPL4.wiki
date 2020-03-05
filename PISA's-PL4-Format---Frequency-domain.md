@@ -7,9 +7,9 @@
 * DELTAF - 4 bytes IEEE 754 floating point, little endian;
 * #VAR X2 - In this field there is twice the number of variables. Not including the time. (4 bytes integer);
 * PL4 SIZE+1 - The PL4 file size in bytes + 1 byte (4 bytes integer);
-* OUTTYPE / NVAR both (4 bytes integer):
+* In 'row' 4 we have CPX / NVAR both (4 bytes integer):
 
-|Description|OUTTYPE|NVAR|ORDER|
+|Description|CPX|NVAR|ORDER|
 |-----------|-------|----|-----|
 |Nothing|0|1|1|
 |Polar|1|2|Abs / Angle|
