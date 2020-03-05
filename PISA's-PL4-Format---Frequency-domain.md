@@ -1,6 +1,6 @@
 ## Binary file byte's positions for frequency domain simulations (UNDER DEVELOPMENT)
 
-![PL4 Description](https://github.com/ldemattos/readPL4/blob/master/misc/PL4_Description.png)
+![PL4 Description](https://github.com/ldemattos/readPL4/blob/issue_%231/misc/PL4_Description_FSCAN.png)
 
 **Notes:**
 * FMAX - This field is related to FMAX, however it is not exactly TMAX. _Still needs further investigation_;
