@@ -9,7 +9,7 @@
 * PL4 SIZE+1 - The PL4 file size in bytes + 1 byte (4 bytes integer);
 * In 'row' 4 we have CPX / NVAR both (4 bytes integer):
 
-|Description|CPX|NVAR|ORDER|
+|Description|CPX|NCH|ORDER|
 |-----------|-------|----|-----|
 |Nothing|0|1|1|
 |Polar|1|2|Abs / Angle|
